@@ -1,0 +1,13 @@
+# Frontend Dependencies & Builds
+**/node_modules/
+**/dist/
+**/.cache/
+
+# ROS2 Build & Log-Verzeichnisse
+**/build/
+**/install/
+**/log/
+
+# Systemdateien
+.DS_Store
+Thumbs.db
