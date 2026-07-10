@@ -1,6 +1,6 @@
 # iRobotArm – Visueller ROS2 Szenario-Builder
 
-[cinnamon-2026-07-10T122432+0200.webm](https://github.com/user-attachments/assets/46331d04-57a0-4f09-8005-c61b8ff08921)
+[workflow.webm](https://github.com/user-attachments/assets/4f4ab515-4aa8-4445-a130-202b9c31f40f)
 
 Ein n8n-ähnlicher Node-Editor für die Programmierung und Optimierung von Industrieroboterarmen mit ROS2.
 
